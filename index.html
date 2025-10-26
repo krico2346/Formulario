@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="img/logo morado.png">
+    <title>Formulario PHP</title>
+</head>
+<body>
+
+    
+    <form action="interconexion.php" method="POST">
+        <header>
+            <img src="img/logo negro.png" alt="Logo">
+            <h1>Formulario de contacto</h1>
+        </header>
+        
+        <label for="nombre">Nombre:</label>
+        <input type="text" name="nombre" id="nombre" placeholder="Ingrese nombre" required>
+        
+
+        <label for="correo">Correo:</label>
+        <input type="email" name="correo" id="correo" placeholder="tucorreo@ejemplo.com" required>
+
+        <label for="telefono">Telefono:</label>
+        <input type="tel" name="telefono" id="telefono" inputmode="numeric" pattern="[0-9]{10}" placeholder="Ej: 3001234567" title="Debe tener 10 dígitos" required>
+
+        <label for="solicitud">Solicitud:</label>
+        <textarea name="solicitud" id="solicitud" rows="4" placeholder="Escriba su solicitud..." required></textarea>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+    
+</body>
+</html>

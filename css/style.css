@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+
+*{
+    transition: all 0.3s ease;
+}
+
+body {
+    font-family: "Audiowide", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;      
+    height: 100vh;           
+    background: linear-gradient(45deg, #23273e, #414974, #060608);
+    margin: 0;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px; 
+}
+
+
+form{
+    display: flex;
+    flex-direction: column;
+    background: #414974;
+    padding: 3rem;
+    padding-right: 4.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    width: 100%;
+    max-width: 500px;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+form:hover{
+    scale: calc(1.01);
+}
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+}
+
+input, textarea, select, button {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+button {
+    width: 105%;
+    margin-top: 1.2rem;
+    background-color: #32385a;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    }
+
+input:focus, textarea:focus, select:focus {
+    background-color: #535d94;
+    outline: none;
+}
+
+button:hover {
+    background-color: #535d94;
+}
